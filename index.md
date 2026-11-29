@@ -69,6 +69,12 @@ The Jamaican flag was the most difficult part of my design because of the diagon
 
 <img width="371" height="232" alt="Screenshot 2026-11-25 161347" src="https://github.com/user-attachments/assets/8fc7416a-7d10-40b5-948e-fd786f8331f2" />
 
+#### **RGB Register**
+
+I used registers to update the RGB values on every rising edge of the clock. When the reset switch is activated, all RGB values become zero and the screen becomes black.
+<img width="375" height="346" alt="Screenshot 2026-11-25 161351" src="https://github.com/user-attachments/assets/2dcecf0a-a315-4410-8596-36d26e9c60ec" />
+
+
 ### **Simulation**
 
 I used Vivado to simulate my new design. I checked how the RGB values and pixel coordinates work with my new code. After that I tested my design on the Basys 3 board. I changed the switches and all four flags worked correctly.
